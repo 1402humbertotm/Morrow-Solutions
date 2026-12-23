@@ -1,0 +1,21 @@
+COMO COLOCAR ESTE SITE NO AR NO DOMÍNIO DO SEU CLIENTE
+=======================================================
+
+Este .zip é o site completo (página, imagens, fontes e estilos). Ele funciona
+em qualquer hospedagem comum — não depende do Flux AI para ficar no ar.
+
+1) Compre o domínio do seu cliente (ex.: drjoao.com.br) no Registro.br, na
+   Hostinger ou onde preferir, e contrate uma hospedagem (a mais simples já
+   serve — é só um site estático).
+
+2) No painel da hospedagem, abra o "Gerenciador de arquivos" e entre na pasta
+   do site (geralmente "public_html").
+
+3) Envie este .zip para essa pasta e use "Extrair" (Extract). O arquivo
+   index.html precisa ficar direto dentro da pasta, não dentro de outra pasta.
+
+4) Aponte o domínio para a hospedagem (a maioria das hospedagens faz isso
+   sozinha quando o domínio é comprado junto) e pronto: abra o domínio no
+   navegador.
+
+Na Hostinger: hPanel > Sites > Gerenciar > Gerenciador de arquivos > public_html.
